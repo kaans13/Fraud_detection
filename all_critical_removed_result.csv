@@ -1,0 +1,2 @@
+removed,mean_fraud_score,delta_mean_fraud_score,recall@0%,delta_recall@0%,recall@1%,delta_recall@1%
+ALL_CRITICAL,0.8006246773453355,-0.09435535137496731,0.6504065040650406,-0.2032520325203252,0.7479674796747967,-0.13008130081300817
