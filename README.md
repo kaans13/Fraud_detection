@@ -80,11 +80,17 @@ Buradaki temel varsayımlar:
 
 ## 📊 Kullanılan Veri
 
-* **Dataset:** Credit Card Fraud Dataset
-* **Toplam işlem:** ~284K
-* **Fraud oranı:** %0.17 civarı
-* Aşırı dengesiz yapı özellikle korunmuştur
+Dataset: Credit Card Fraud Dataset (ULB)
 
+Kaynak: Kaggle – ULB Machine Learning Group
+
+Link: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+Toplam işlem: ~284.000
+
+Fraud oranı: %0.17 civarı (aşırı dengesiz veri)
+
+⚠️ Not: Dataset dosyası (~150 MB) boyutu nedeniyle GitHub reposuna bilinçli olarak eklenmemiştir.
 ---
 
 ## 🎯 Performans Sonuçları (Dinamik Eşik)
